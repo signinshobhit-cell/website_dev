@@ -9,6 +9,10 @@
   const markers = [];
 
   function focusMarket(card) {
+    if (card.hidden) {
+      search.value = '';
+      filterMarkets();
+    }
     cards.forEach(item => item.classList.toggle('is-selected', item === card));
     markers.forEach(marker => marker.setAttribute('aria-current', marker.dataset.target === card.id ? 'location' : 'false'));
   }
@@ -30,12 +34,13 @@
 
   const svg = mapHost.querySelector('svg');
   if (!svg) return;
+  svg.setAttribute('role', 'group');
   svg.setAttribute('aria-label', 'Map of China with selectable sourcing market locations');
   const group = document.createElementNS(ns, 'g');
   group.setAttribute('class', 'interactive-market-markers');
   cards.forEach((card, index) => {
     const lat = Number(card.dataset.lat), lon = Number(card.dataset.lon);
-    const offsets = { guzhen: [-10, -9], longrui: [10, -9], chenghai: [-8, 9], chaozhou: [10, 9] };
+    const offsets = { 'market-guzhen': [-12, -10], 'market-longrui': [12, -10], 'market-chenghai': [-10, 11], 'market-chaozhou': [12, 11] };
     const [dx, dy] = offsets[card.id] || [0, 0];
     const x = 40 + (lon - 73.7) * 10.45 + dx;
     const y = 25 + (53.5 - lat) * 13.4 + dy;

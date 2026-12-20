@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" role="img" aria-labelledby="title desc">
+  <title id="title">China to India sourcing journey</title>
+  <desc id="desc">An illustration of a factory, cargo ship and Indian port connected by a shipping route.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#245b53"/><stop offset="1" stop-color="#102f34"/></linearGradient>
+    <linearGradient id="land" x2="1" y2="1"><stop stop-color="#548e78"/><stop offset="1" stop-color="#306351"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#b9e2cd" stroke-opacity=".12"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect x="4" y="4" width="632" height="462" rx="28" fill="url(#panel)" stroke="#77a891" stroke-opacity=".55"/>
+  <rect x="5" y="5" width="630" height="460" rx="27" fill="url(#grid)"/>
+  <g fill="none" stroke="#a4cbb2" stroke-opacity=".16"><circle cx="318" cy="237" r="168"/><circle cx="318" cy="237" r="124"/><circle cx="318" cy="237" r="80"/><path d="M150 237h336M318 69v336"/></g>
+  <g fill="#c4ed8a" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2"><text x="30" y="37">SOURCING ROUTE</text><text x="548" y="37">01 / 03</text></g>
+  <path d="M52 193l39-20 160 11 33 27-52 24-139-8z" fill="#071f21" opacity=".35" filter="url(#shadow)"/>
+  <path d="M46 181l53-24 140 11 42 27-51 27-144-12z" fill="url(#land)" stroke="#8ab39a"/>
+  <g stroke="#a9cbb3" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M86 135l42-22 104 11-40 22z" fill="#83a992"/><path d="M86 135v49l106 13v-51z" fill="#507b67"/><path d="M192 146l40-22v49l-40 24z" fill="#345a4e"/>
+    <path d="M91 133l38-21 104 11-39 22z" fill="#9bb99a"/>
+    <path d="M107 126v-32l13-6v31z" fill="#668b75"/><path d="M107 94l13-6 9 2-13 7z" fill="#b1c9ab"/><path d="M120 119V88l9 2v24z" fill="#436e5d"/>
+    <path d="M149 131v-27l12-6v27z" fill="#668b75"/><path d="M149 104l12-6 9 2-12 6z" fill="#b1c9ab"/><path d="M161 125V98l9 2v23z" fill="#436e5d"/>
+    <g fill="#c9e7b4" stroke="none"><path d="M96 148l13 2v13l-13-2zM116 150l13 2v13l-13-2zM136 153l13 2v13l-13-2zM156 155l13 2v13l-13-2zM176 158l10 1v13l-10-1z"/></g>
+  </g>
+  <path d="M255 199C341 116 418 146 428 218S501 307 548 311" fill="none" stroke="#c5f28e" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+  <circle cx="255" cy="199" r="6" fill="#c5f28e" stroke="#173e39" stroke-width="3"/><circle cx="548" cy="311" r="6" fill="#c5f28e" stroke="#173e39" stroke-width="3"/>
+  <g transform="translate(258 237)" stroke="#a5c7ad" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M0 42l115 9 44-19-117-8z" fill="#6c9981"/><path d="M0 42l15 23 107 9 25-20 12-22-44 19z" fill="#2d675a"/><path d="M15 65l107 9 11-9-112-9z" fill="#1f4944"/>
+    <path d="M22 27v-17l23 2v18z" fill="#9dbc9e"/><path d="M22 10l12-7 24 2-13 7z" fill="#c3d7b1"/><path d="M45 12l13-7v17l-13 8z" fill="#537d68"/>
+    <g fill="#a5ce79"><path d="M55 33v-16l22 2v17z"/><path d="M79 36V20l22 2v16z"/></g>
+    <g fill="#7ca68b"><path d="M55 17l10-6 22 2-10 6zM79 20l10-6 22 2-10 6zM101 22l10-6v16l-10 6zM77 19l10-6v17l-10 6z"/></g>
+  </g>
+  <g transform="translate(462 291)" stroke="#a9cbb3" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M0 43l49-21 92 8 22 20-52 23-94-9z" fill="#477d66"/>
+    <path d="M30 26V-15l8-4v41zM38-19l66 5 6 7-72-5zM104-14v35l-6-1V-8z" fill="#8cae91"/>
+    <path d="M52 38V15l25-9 28 3v25l-24 10z" fill="#527c68"/><path d="M52 15l25-9 28 3-24 10z" fill="#a4b99a"/><path d="M81 19l24-10v25l-24 10z" fill="#355b4c"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="700" fill="#e2efdd"><text x="49" y="251" font-size="15">CHINA</text><text x="49" y="268" font-size="11" font-weight="400" fill="#afcbb8">Supplier search</text><text x="285" y="332" font-size="13">FREIGHT</text><text x="285" y="349" font-size="11" font-weight="400" fill="#afcbb8">Shipment planning</text><text x="470" y="393" font-size="15">INDIA</text><text x="470" y="410" font-size="11" font-weight="400" fill="#afcbb8">Import readiness</text></g>
+  <path d="M30 433h580" stroke="#a4cbb2" stroke-opacity=".3"/>
+  <text x="30" y="451" fill="#b7d1bc" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">SOURCE  ·  CHECK  ·  SHIP  ·  SETTLE</text>
+</svg>
