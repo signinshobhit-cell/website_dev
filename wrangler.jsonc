@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ygi-logistics",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./.cloudflare-ygi",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "ygi.yuvglobal.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
