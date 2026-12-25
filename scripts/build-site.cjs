@@ -23,6 +23,16 @@ function build(root, destination = path.join(root, 'dist')) {
     }
   };
   assetFiles('assets');
+  // Publish the isolated YGI static app bundle without exposing archive-only files.
+  const ygiFiles = folder => {
+    if (!fs.existsSync(path.join(root, folder))) return;
+    for (const entry of fs.readdirSync(path.join(root, folder), { withFileTypes: true })) {
+      const relative = path.join(folder, entry.name);
+      if (entry.isDirectory()) ygiFiles(relative);
+      else if (entry.isFile() && /\.(html|css|js|svg|ico|png|webmanifest)$/i.test(entry.name)) copy(relative);
+    }
+  };
+  ygiFiles('ygi');
   const publicNews = JSON.parse(fs.readFileSync(path.join(root, 'data/news.json'), 'utf8'));
   if (!Array.isArray(publicNews.items) || publicNews.items.some(item => item.published !== true)) throw new Error('Public news must contain only published items.');
   copy('data/news.json');
