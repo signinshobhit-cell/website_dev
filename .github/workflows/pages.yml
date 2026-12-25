@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
+      - name: Extract YGI website and app
+        run: unzip -oq ygi-site.zip -d .
       - uses: actions/configure-pages@v5
       - name: Refresh official currency references
         run: node scripts/update-fx.cjs
