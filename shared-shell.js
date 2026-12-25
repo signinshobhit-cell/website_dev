@@ -14,6 +14,16 @@ function initServicesDropdown() {
 
   if (!dropdown || !toggle) return;
 
+  const servicesGrid = dropdown.querySelector('.services-dropdown-grid');
+  if (servicesGrid && !servicesGrid.querySelector('[data-ygi-link]')) {
+    const link = document.createElement('a');
+    link.href = '/ygi/';
+    link.className = 'service-dropdown-item';
+    link.dataset.ygiLink = '';
+    link.innerHTML = '<span><strong>YGI Logistics Platform</strong><small>Freight, clearance and yard workflows</small></span>';
+    servicesGrid.append(link);
+  }
+
 
   toggle.addEventListener('click', function(e) {
 
