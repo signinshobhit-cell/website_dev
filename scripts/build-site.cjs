@@ -59,6 +59,34 @@ function build(root, destination = path.join(root, 'dist')) {
     }
   };
   refreshSharedShell(destination);
+  const writePublicSitemap = folder => {
+    const locations = new Set();
+    const collect = directory => {
+      for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+        const file = path.join(directory, entry.name);
+        if (entry.isDirectory()) { collect(file); continue; }
+        if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+        const markup = fs.readFileSync(file, 'utf8');
+        const metas = [...markup.matchAll(/<meta\b[^>]*>/gi)].map(match => match[0]);
+        const noindex = metas.some(tag => /\bname=["']robots["']/i.test(tag) && /\bcontent=["'][^"']*noindex/i.test(tag));
+        if (noindex || /<meta\b[^>]*\bhttp-equiv=["']refresh["']/i.test(markup)) continue;
+        const canonical = markup.match(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/i);
+        const href = canonical?.[0].match(/\bhref=["']([^"']+)["']/i)?.[1];
+        if (!href) continue;
+        try {
+          const url = new URL(href.replace(/&amp;/g, '&'), 'https://www.yuvglobal.com/');
+          if (url.protocol !== 'https:' || url.hostname !== 'www.yuvglobal.com' || url.search || url.hash || url.pathname === '/ygi' || url.pathname.startsWith('/ygi/')) continue;
+          locations.add(url.href);
+        } catch {}
+      }
+    };
+    collect(folder);
+    const escapeXml = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+    const entries = [...locations].sort().map(url => '  <url><loc>' + escapeXml(url) + '</loc></url>');
+    const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...entries, '</urlset>', ''].join('\n');
+    fs.writeFileSync(path.join(folder, 'sitemap.xml'), sitemap);
+  };
+  writePublicSitemap(destination);
   fs.writeFileSync(path.join(destination, '.nojekyll'), '');
   return destination;
 }
