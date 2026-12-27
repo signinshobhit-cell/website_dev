@@ -47,6 +47,18 @@ function build(root, destination = path.join(root, 'dist')) {
   }
   if (fs.existsSync(path.join(root, 'data/fx-rates.json'))) copy('data/fx-rates.json');
   for (const image of new Set(publicNews.items.map(item => item.image).filter(image => /^news-images\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp|gif)$/i.test(image)))) copy(image);
+  const refreshSharedShell = folder => {
+    for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
+      const file = path.join(folder, entry.name);
+      if (entry.isDirectory()) refreshSharedShell(file);
+      else if (entry.isFile() && entry.name.endsWith('.html')) {
+        const html = fs.readFileSync(file, 'utf8');
+        const refreshed = html.replace(/src=(["'])(?:\.\/)?shared-shell\.js(?:\?[^"']*)?\1/gi, 'src=$1shared-shell.js?v=20261227-social$1');
+        if (refreshed !== html) fs.writeFileSync(file, refreshed);
+      }
+    }
+  };
+  refreshSharedShell(destination);
   fs.writeFileSync(path.join(destination, '.nojekyll'), '');
   return destination;
 }
