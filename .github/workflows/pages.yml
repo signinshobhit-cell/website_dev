@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Extract YGI website and app
-        run: unzip -oq ygi-site.zip -d .
+        run: mkdir -p ygi && unzip -oq ygi-site.zip -d ygi
       - uses: actions/configure-pages@v5
       - name: Refresh official currency references
         run: node scripts/update-fx.cjs
