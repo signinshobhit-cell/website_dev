@@ -234,6 +234,28 @@
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
+  
+    /* Client showcase marquee */
+    .client-showcase { padding: 4.5rem 0 4rem; background: #f7faf8; overflow: hidden; }
+    .client-showcase .section-heading { margin-bottom: 2rem; }
+    .client-showcase .eyebrow { color: #16845c; }
+    .client-marquee { overflow: hidden; width: 100%; position: relative; padding: .75rem 0 1.25rem; }
+    .client-marquee::before, .client-marquee::after { content: ''; position: absolute; z-index: 1; top: 0; bottom: 0; width: clamp(24px, 5vw, 76px); pointer-events: none; }
+    .client-marquee::before { left: 0; background: linear-gradient(90deg, #f7faf8, transparent); }
+    .client-marquee::after { right: 0; background: linear-gradient(270deg, #f7faf8, transparent); }
+    .client-marquee-track { display: flex; width: max-content; animation: client-marquee-scroll 64s linear infinite; }
+    .client-marquee:hover .client-marquee-track, .client-marquee:focus-within .client-marquee-track { animation-play-state: paused; }
+    .client-marquee-group { display: flex; align-items: stretch; gap: 1rem; padding-right: 1rem; }
+    .client-card { box-sizing: border-box; display: flex; align-items: center; gap: .9rem; width: 252px; min-height: 98px; padding: 1rem 1.15rem; border: 1px solid #e5ece8; border-radius: 14px; background: #fff; box-shadow: 0 8px 24px rgba(20, 55, 40, .045); }
+    .client-mark { display: grid; place-items: center; flex: 0 0 48px; width: 48px; height: 48px; border-radius: 13px; color: #fff; background: #126c4b; font-size: .78rem; line-height: 1; font-weight: 800; letter-spacing: -.03em; }
+    .client-card:nth-child(4n + 2) .client-mark { background: #275d7a; }
+    .client-card:nth-child(4n + 3) .client-mark { background: #8b5b25; }
+    .client-card:nth-child(4n) .client-mark { background: #624a83; }
+    .client-name { color: #26372f; font-size: .9rem; line-height: 1.35; font-weight: 650; }
+    @keyframes client-marquee-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (max-width: 600px) { .client-showcase { padding: 3.25rem 0 2.75rem; } .client-card { width: 214px; min-height: 86px; padding: .85rem; gap: .7rem; } .client-mark { flex-basis: 42px; width: 42px; height: 42px; } .client-name { font-size: .82rem; } }
+    @media (prefers-reduced-motion: reduce) { .client-marquee { overflow-x: auto; } .client-marquee-track { animation: none; } .client-marquee-group[aria-hidden="true"] { display: none; } }
+
   </style>
   <link rel="stylesheet" href="news-archive.css">
 <link rel="stylesheet" href="hero-globe.css?v=20261010-mobile"><link rel="stylesheet" href="seo-services.css"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://www.yuvglobal.com/#business","name":"Yuvglobal","url":"https://www.yuvglobal.com/","telephone":"+919220819906","email":"shobhit@flexlyf.com","address":{"@type":"PostalAddress","streetAddress":"310, Arjangarh","addressLocality":"New Delhi","addressRegion":"Delhi","addressCountry":"IN"},"areaServed":[{"@type":"Country","name":"India"},{"@type":"AdministrativeArea","name":"Delhi"},{"@type":"AdministrativeArea","name":"Uttar Pradesh"},{"@type":"City","name":"Mumbai"}]},{"@type":"WebSite","@id":"https://www.yuvglobal.com/#website","url":"https://www.yuvglobal.com/","name":"Yuvglobal"},{"@type":"WebPage","url":"https://www.yuvglobal.com/","about":{"@id":"https://www.yuvglobal.com/#business"}}]}</script><link rel="stylesheet" href="home-brand.css">
@@ -646,6 +668,54 @@
             <div class="stat-number" data-target="5">0+</div>
             <div class="stat-label">Years Experience</div>
             <div class="stat-description">Combined team expertise</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Client showcase -->
+    <section class="client-showcase" aria-labelledby="client-showcase-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">TRUSTED PARTNERS</span>
+          <h2 id="client-showcase-title">Our Clients</h2>
+          <p>Businesses we are proud to work with.</p>
+        </div>
+      </div>
+      <div class="client-marquee" aria-label="Client companies, scrolling automatically">
+        <div class="client-marquee-track">
+          <div class="client-marquee-group" role="list">
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UM</span><span class="client-name">Uma Mahesh Silks Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MOS</span><span class="client-name">Mirraw Online Service Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MS</span><span class="client-name">Mahesh Silks</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBOF</span><span class="client-name">TBOF Foods Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBIF</span><span class="client-name">TBIF Middle East Food Trading LLC</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UT</span><span class="client-name">Utkal Technocare Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TS</span><span class="client-name">Transglobal Supplies</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">AF</span><span class="client-name">Arihant Flexipack Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">ABZO</span><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">DV</span><span class="client-name">Dani Ventures</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">YE</span><span class="client-name">Yash Enterprises</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MF</span><span class="client-name">Meraaki Forge Niryat LLP</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">PH</span><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">NI</span><span class="client-name">Neevra International</span></div>
+          </div>
+          <div class="client-marquee-group" aria-hidden="true">
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UM</span><span class="client-name">Uma Mahesh Silks Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MOS</span><span class="client-name">Mirraw Online Service Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MS</span><span class="client-name">Mahesh Silks</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBOF</span><span class="client-name">TBOF Foods Private Limited</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBIF</span><span class="client-name">TBIF Middle East Food Trading LLC</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UT</span><span class="client-name">Utkal Technocare Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TS</span><span class="client-name">Transglobal Supplies</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">AF</span><span class="client-name">Arihant Flexipack Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">ABZO</span><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">DV</span><span class="client-name">Dani Ventures</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">YE</span><span class="client-name">Yash Enterprises</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MF</span><span class="client-name">Meraaki Forge Niryat LLP</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">PH</span><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">NI</span><span class="client-name">Neevra International</span></div>
           </div>
         </div>
       </div>
