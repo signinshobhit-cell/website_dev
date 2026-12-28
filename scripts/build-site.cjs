@@ -53,7 +53,7 @@ function build(root, destination = path.join(root, 'dist')) {
       if (entry.isDirectory()) refreshSharedShell(file);
       else if (entry.isFile() && entry.name.endsWith('.html')) {
         const html = fs.readFileSync(file, 'utf8');
-        const refreshed = html.replace(/src=(["'])(?:\.\/)?shared-shell\.js(?:\?[^"']*)?\1/gi, 'src=$1shared-shell.js?v=20261228-reddit$1');
+        const refreshed = html.replace(/src=(["'])(?:\.\/)?shared-shell\.js(?:\?[^"']*)?\1/gi, 'src=$1shared-shell.js?v=20261228-quora$1');
         if (refreshed !== html) fs.writeFileSync(file, refreshed);
       }
     }
