@@ -246,14 +246,14 @@
     .client-marquee-track { display: flex; width: max-content; animation: client-marquee-scroll 64s linear infinite; }
     .client-marquee:hover .client-marquee-track, .client-marquee:focus-within .client-marquee-track { animation-play-state: paused; }
     .client-marquee-group { display: flex; align-items: stretch; gap: 1rem; padding-right: 1rem; }
-    .client-card { box-sizing: border-box; display: flex; align-items: center; gap: .9rem; width: 252px; min-height: 98px; padding: 1rem 1.15rem; border: 1px solid #e5ece8; border-radius: 14px; background: #fff; box-shadow: 0 8px 24px rgba(20, 55, 40, .045); }
+    .client-card { box-sizing: border-box; display: flex; align-items: center; gap: .85rem; width: 310px; min-height: 112px; padding: .85rem 1rem; border: 1px solid #e5ece8; border-radius: 14px; background: #fff; box-shadow: 0 8px 24px rgba(20, 55, 40, .045); } .client-logo { display: block; flex: 0 0 96px; width: 96px; height: 64px; object-fit: contain; border-radius: 5px; }
     .client-mark { display: grid; place-items: center; flex: 0 0 48px; width: 48px; height: 48px; border-radius: 13px; color: #fff; background: #126c4b; font-size: .78rem; line-height: 1; font-weight: 800; letter-spacing: -.03em; }
     .client-card:nth-child(4n + 2) .client-mark { background: #275d7a; }
     .client-card:nth-child(4n + 3) .client-mark { background: #8b5b25; }
     .client-card:nth-child(4n) .client-mark { background: #624a83; }
-    .client-name { color: #26372f; font-size: .9rem; line-height: 1.35; font-weight: 650; }
+    .client-name { color: #26372f; font-size: .84rem; line-height: 1.35; font-weight: 650; text-align: left; }
     @keyframes client-marquee-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-    @media (max-width: 600px) { .client-showcase { padding: 3.25rem 0 2.75rem; } .client-card { width: 214px; min-height: 86px; padding: .85rem; gap: .7rem; } .client-mark { flex-basis: 42px; width: 42px; height: 42px; } .client-name { font-size: .82rem; } }
+    @media (max-width: 600px) { .client-showcase { padding: 3.25rem 0 2.75rem; } .client-card { width: 264px; min-height: 112px; padding: .75rem; gap: .65rem; } .client-mark { flex-basis: 42px; width: 42px; height: 42px; } .client-name { font-size: .78rem; } .client-logo { flex-basis: 78px; width: 78px; height: 54px; } }
     @media (prefers-reduced-motion: reduce) { .client-marquee { overflow-x: auto; } .client-marquee-track { animation: none; } .client-marquee-group[aria-hidden="true"] { display: none; } }
 
   </style>
@@ -687,34 +687,34 @@
         <div class="client-marquee-track">
           <div class="client-marquee-group" role="list">
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UM</span><span class="client-name">Uma Mahesh Silks Private Limited</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MOS</span><span class="client-name">Mirraw Online Service Private Limited</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MS</span><span class="client-name">Mahesh Silks</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBOF</span><span class="client-name">TBOF Foods Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/mirraw.png" alt=""><span class="client-name">Mirraw Online Services Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/mahesh-silks.png" alt=""><span class="client-name">Mahesh Silks</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/two-brothers.png" alt=""><span class="client-name">TBOF Foods Private Limited</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBIF</span><span class="client-name">TBIF Middle East Food Trading LLC</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UT</span><span class="client-name">Utkal Technocare Pvt. Ltd.</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TS</span><span class="client-name">Transglobal Supplies</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">AF</span><span class="client-name">Arihant Flexipack Pvt. Ltd.</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">ABZO</span><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">DV</span><span class="client-name">Dani Ventures</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/utkal.png" alt=""><span class="client-name">Utkal Technocare Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/transglobal-supplies.png" alt=""><span class="client-name">Transglobal Supplies</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/arihant-flexi-pack.png" alt=""><span class="client-name">Arihant Flexipack Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/abzo.png" alt=""><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/dani-ventures.png" alt=""><span class="client-name">Dani Ventures</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">YE</span><span class="client-name">Yash Enterprises</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MF</span><span class="client-name">Meraaki Forge Niryat LLP</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">PH</span><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/meraaki-forge.png" alt=""><span class="client-name">Meraaki Forge Niryat LLP</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/panasia-herbal.png" alt=""><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">NI</span><span class="client-name">Neevra International</span></div>
           </div>
           <div class="client-marquee-group" aria-hidden="true">
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UM</span><span class="client-name">Uma Mahesh Silks Private Limited</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MOS</span><span class="client-name">Mirraw Online Service Private Limited</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MS</span><span class="client-name">Mahesh Silks</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBOF</span><span class="client-name">TBOF Foods Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/mirraw.png" alt=""><span class="client-name">Mirraw Online Services Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/mahesh-silks.png" alt=""><span class="client-name">Mahesh Silks</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/two-brothers.png" alt=""><span class="client-name">TBOF Foods Private Limited</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TBIF</span><span class="client-name">TBIF Middle East Food Trading LLC</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">UT</span><span class="client-name">Utkal Technocare Pvt. Ltd.</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">TS</span><span class="client-name">Transglobal Supplies</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">AF</span><span class="client-name">Arihant Flexipack Pvt. Ltd.</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">ABZO</span><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">DV</span><span class="client-name">Dani Ventures</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/utkal.png" alt=""><span class="client-name">Utkal Technocare Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/transglobal-supplies.png" alt=""><span class="client-name">Transglobal Supplies</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/arihant-flexi-pack.png" alt=""><span class="client-name">Arihant Flexipack Private Limited</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/abzo.png" alt=""><span class="client-name">ABZO Food and Beverages Ingredients LLP</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/dani-ventures.png" alt=""><span class="client-name">Dani Ventures</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">YE</span><span class="client-name">Yash Enterprises</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">MF</span><span class="client-name">Meraaki Forge Niryat LLP</span></div>
-            <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">PH</span><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/meraaki-forge.png" alt=""><span class="client-name">Meraaki Forge Niryat LLP</span></div>
+            <div class="client-card" role="listitem"><img class="client-logo" src="assets/panasia-herbal.png" alt=""><span class="client-name">Panasia Herbal Pvt. Ltd.</span></div>
             <div class="client-card" role="listitem"><span class="client-mark" aria-hidden="true">NI</span><span class="client-name">Neevra International</span></div>
           </div>
         </div>
