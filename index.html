@@ -749,11 +749,31 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
           </div>
-          <div class="about-image fade-in">
-            <svg class="about-image-placeholder" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-              <circle cx="12" cy="7" r="4"></circle>
-            </svg>
+          <div class="about-image fade-in marquee" aria-label="Founder">
+            <div class="marquee-track">
+              <!-- Set 1 -->
+              <figure class="marquee-item">
+                <img src="asset/shobhit_verma.jpg" alt="Yuvglobal highlight 1" loading="lazy">
+              </figure>
+              <figure class="marquee-item">
+                <img src="asset/shobhit_verma1.jpg" alt="Yuvglobal highlight 2" loading="lazy">
+              </figure>
+              <figure class="marquee-item">
+                <img src="asset/shobhit_verma2.jpg" alt="Yuvglobal highlight 3" loading="lazy">
+              </figure>
+
+              <!-- Set 2 (duplicate for seamless loop) -->
+              <figure class="marquee-item" aria-hidden="true">
+                <img src="asset/shobhit_verma.jpg" alt="" loading="lazy">
+              </figure>
+              <figure class="marquee-item" aria-hidden="true">
+                <img src="asset/shobhit_verma1.jpg" alt="" loading="lazy">
+              </figure>
+              <figure class="marquee-item" aria-hidden="true">
+                <img src="asset/shobhit_verma2.jpg" alt="" loading="lazy">
+              </figure>
+            </div>
+          </div>
           </div>
         </div>
       </div>
