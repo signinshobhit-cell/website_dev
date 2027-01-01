@@ -1964,3 +1964,45 @@ footer.footer h4 {
     transform: translateX(-50%);
   }
 }
+.about-image.marquee {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: block !important;
+  overflow: hidden !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  border-radius: 12px;
+}
+
+.marquee-track {
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  background: transparent !important;
+  animation: marquee-scroll 16s linear infinite;
+  will-change: transform;
+}
+
+.marquee-item {
+  flex: 0 0 auto;
+  width: 280px;   /* Keeps all 3 photos the exact same width */
+  height: 360px;  /* Keeps all 3 photos the exact same height */
+  margin: 0 16px 0 0;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: transparent !important;
+}
+
+.marquee-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top; /* Keeps heads from getting cropped */
+  display: block;
+}
